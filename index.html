@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="calculator">
+      <div class="display">
+        <input type="text" id="display" readonly />
+      </div>
+      <div>
+        <input type="button" value="AC" class="operator" onclick="clearDisplay(this)">
+        <input type="button" value="DE" class="operator" onclick="deleteLast(this)">
+        <input type="button" value="." class="operator" onclick="appendValue('.', this)">
+        <input type="button" value="/" class="operator" onclick="appendValue('/', this)">
+      </div>
+      <div>
+        <input type="button" value="7" onclick="appendValue('7', this)">
+        <input type="button" value="8" onclick="appendValue('8', this)">
+        <input type="button" value="9" onclick="appendValue('9', this)">
+        <input type="button" value="*" class="operator" onclick="appendValue('*', this)">
+      </div>
+      <div>
+        <input type="button" value="4" onclick="appendValue('4', this)">
+        <input type="button" value="5" onclick="appendValue('5', this)">
+        <input type="button" value="6" onclick="appendValue('6', this)">
+        <input type="button" value="-" class="operator" onclick="appendValue('-', this)">
+      </div>
+      <div>
+        <input type="button" value="1" onclick="appendValue('1', this)">
+        <input type="button" value="2" onclick="appendValue('2', this)">
+        <input type="button" value="3" onclick="appendValue('3', this)">
+        <input type="button" value="+" class="operator" onclick="appendValue('+', this)">
+      </div>
+      <div>
+        <input type="button" value="00" onclick="appendValue('00', this)">
+        <input type="button" value="0" onclick="appendValue('0', this)">
+        <input type="button" value="=" class="equal operator" onclick="calculate(this)">
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <h3>Made with ❤️ by Gulsan</h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

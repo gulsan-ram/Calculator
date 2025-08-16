@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e3f9ff;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator {
+  background: #3a4452;
+  padding: 20px;
+  border-radius: 10px;
+  border: 3px solid #00ffc3;
+  box-shadow: 0 0 25px rgba(0, 255, 195, 0.2);
+}
+
+.calculator input {
+  border: 0;
+  outline: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: #3a4452; 
+  font-size: 20px;
+  color: #fff;
+  cursor: pointer;
+  margin: 10px;
+  box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.05),
+              5px 5px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease;
+}
+
+.calculator .display input {
+  text-align: right;
+  flex: 1;
+  font-size: 45px;
+  box-shadow: none;
+  color: #fff;
+  background: transparent;
+}
+
+.display {
+  display: flex;
+  justify-content: flex-end;
+  margin: 20px 0;
+}
+
+.equal {
+  width: 145px;
+  background: #3a4452;
+  color: #33ffd8;
+  font-weight: bold;
+}
+
+.operator {
+  color: #33ffd8;
+}
+
+input[type="button"]:not(.operator):not(.equal):not([value="AC"]):not([value="DE"]).glow {
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.9),
+              0 0 30px rgba(0, 123, 255, 0.7);
+}
+
+input[value="AC"] {
+  color: #33ffd8;
+  font-weight: bold;
+}
+
+input[value="DE"] {
+  color: #33ffd8;
+  font-weight: bold;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  background: #e3f9ff;
+  padding: 10px;
+}
+
